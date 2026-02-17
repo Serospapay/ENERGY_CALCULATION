@@ -1,0 +1,18 @@
+{
+  "name": "Калькулятор енергонезалежності",
+  "short_name": "Енергокалькулятор",
+  "description": "Підбір зарядної станції або акумулятора з інвертором для домашньої техніки",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
